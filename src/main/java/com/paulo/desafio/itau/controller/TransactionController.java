@@ -1,6 +1,6 @@
 package com.paulo.desafio.itau.controller;
 
-import com.paulo.desafio.itau.Service.TransactionService;
+import com.paulo.desafio.itau.service.TransactionService;
 import com.paulo.desafio.itau.dto.TransactionDto;
 import com.paulo.desafio.itau.model.Transaction;
 import org.springframework.beans.factory.annotation.Autowired;

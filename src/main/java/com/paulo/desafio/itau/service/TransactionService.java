@@ -1,4 +1,4 @@
-package com.paulo.desafio.itau.Service;
+package com.paulo.desafio.itau.service;
 
 import com.paulo.desafio.itau.model.Transaction;
 import org.springframework.stereotype.Service;
